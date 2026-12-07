@@ -21,3 +21,12 @@ function render() {
 grid.addEventListener('click', event => { const button = event.target.closest('[data-hours]'); if (!button) return; selected = Number(button.dataset.hours); render(); grid.querySelector(`[data-hours="${selected}"]`).focus(); });
 document.querySelectorAll('[data-period]').forEach(button => button.addEventListener('click', () => { period = button.dataset.period; render(); }));
 render();
+
+// Floor plans are informational; no occupancy or booking state is inferred.
+const floorButtons = document.querySelectorAll('[data-floor]');
+const floorPanels = document.querySelectorAll('[data-floor-panel]');
+floorButtons.forEach(button => button.addEventListener('click', () => {
+  const selectedFloor = button.dataset.floor;
+  floorButtons.forEach(item => { const active = item.dataset.floor === selectedFloor; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
+  floorPanels.forEach(panel => { panel.hidden = panel.dataset.floorPanel !== selectedFloor; });
+}));
