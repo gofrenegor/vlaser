@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b0c">
+  <meta name="description" content="MAIN — компьютерный клуб. Тарифы и конфигурация игровых компьютеров.">
+  <title>MAIN — компьютерный клуб</title>
+  <link rel="preload" href="assets/main-hero.jpg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="MAIN — на главную">MAIN<span>КОМПЬЮТЕРНЫЙ КЛУБ</span></a>
+    <nav aria-label="Основная навигация"><a href="#prices">Тарифы</a><a href="#hardware">Железо</a></nav>
+    <a class="header-cta" href="#prices">Выбрать тариф</a>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero__image" aria-hidden="true"></div><div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__inner wrap">
+        <p class="eyebrow"><span></span> КОМПЬЮТЕРНЫЙ КЛУБ</p>
+        <h1>ТВОЯ ИГРА.<br><em>ТВОЙ MAIN.</em></h1>
+        <p class="hero__lead">Место для одной игры и долгих игровых сессий.</p>
+        <a class="button button--primary" href="#prices">Смотреть тарифы</a>
+      </div>
+      <div class="hero__bottom wrap"><span>ИГРАЙ НА СВОИХ УСЛОВИЯХ</span><span>ЛИСТАЙ ВНИЗ <b>↓</b></span></div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div>MAIN COMPUTER CLUB <i>✳</i> YOUR GAME YOUR RULES <i>✳</i> MAIN COMPUTER CLUB <i>✳</i> YOUR GAME YOUR RULES <i>✳</i></div></div>
+    <section class="prices section wrap" id="prices">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> ВЫБИРАЙ СВОЙ РИТМ</p><h2>ВРЕМЯ<br><em>ИГРАТЬ.</em></h2></div><p>Пара матчей или долгая игровая сессия — выбирай пакет под свои планы.</p></div>
+      <div class="price-shell">
+        <div class="price-top"><div><p class="overline">ТАРИФЫ MAIN</p><h3>Сколько будем играть?</h3></div><div class="period" role="group" aria-label="День посещения"><button type="button" class="active" data-period="weekday" aria-pressed="true">Будни</button><button type="button" data-period="weekend" aria-pressed="false">Выходные</button></div></div>
+        <div class="price-grid" id="price-grid" aria-label="Выбор тарифа"></div>
+        <div class="selection" aria-live="polite"><div><span class="selection__label">ВАШ ВЫБОР</span><strong id="selection-name">5 часов · Будни</strong></div><div class="selection__right"><strong id="selection-price">700 ₽</strong><span>Онлайн-запись пока недоступна</span></div></div>
+      </div>
+      <p class="price-note">Выберите день и пакет, чтобы узнать стоимость. Онлайн-бронирование пока недоступно.</p>
+    </section>
+    <section class="hardware" id="hardware"><div class="wrap hardware__inner"><div class="hardware__intro"><p class="eyebrow"><span></span> ВНУТРИ MAIN</p><h2>МОЩНОСТЬ<br><em>В ДЕТАЛЯХ.</em></h2><p>Всё, что нужно, чтобы сосредоточиться на игре.</p><div class="chip-art" aria-hidden="true"><div><small>ENGINEERED FOR</small><strong>THE<br>GAME<span>.</span></strong></div></div></div><div class="specs"><div class="specs__head"><span>КОНФИГУРАЦИЯ ПК</span><span>MAIN / HARDWARE</span></div><div class="spec"><span>Видеокарта</span><strong>GeForce RTX 5060 Ti <small>8 ГБ</small></strong></div><div class="spec"><span>Процессор</span><strong>AMD Ryzen 7 7800X3D</strong></div><div class="spec"><span>Оперативная память</span><strong>ADATA XPG Lancer Blade RGB <small>32 ГБ DDR5</small></strong></div><div class="spec"><span>Монитор</span><strong>Thunderobot Zero 25F400LM</strong></div><details><summary>Полная конфигурация <span>+</span></summary><dl><div><dt>Материнская плата</dt><dd>ASRock B650M-HDV/M.2</dd></div><div><dt>Накопитель</dt><dd>Apacer AS2280P4X, 256 ГБ NVMe</dd></div><div><dt>Блок питания</dt><dd>MSI MAG A650BN</dd></div><div><dt>Охлаждение</dt><dd>Башенный кулер на 150 Вт</dd></div></dl></details></div></div></section>
+    <section class="closing wrap"><p class="eyebrow"><span></span> УВИДИМСЯ В ИГРЕ</p><h2>ГОТОВ<br><em>НАЧАТЬ?</em></h2><a href="#prices" class="button button--outline">Выбрать тариф</a><div class="closing__mark" aria-hidden="true">M</div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer__inner"><a class="brand" href="#top">MAIN<span>КОМПЬЮТЕРНЫЙ КЛУБ</span></a><p>Твоё время. Твоя игра.</p><a href="#top">Наверх ↑</a></div></footer>
+</body>
+</html>
