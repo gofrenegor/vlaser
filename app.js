@@ -27,7 +27,9 @@ function render() {
   const quantity = seats.size || 1;
   document.querySelector('#selection-price').textContent = tariff ? formatPrice(tariff[period] * quantity) : 'Уточнить в клубе';
   document.querySelector('#selection-caption').textContent = seats.size ? `Выбрано мест: ${seats.size}` : 'За одно место';
-  document.querySelector('#choose-seat').disabled = selected === 'custom' && (!Number.isInteger(hours) || hours < 1 || hours > 24);
+  const invalidCustom = selected === 'custom' && (!Number.isInteger(hours) || hours < 1 || hours > 24);
+  document.querySelector('#choose-seat').disabled = invalidCustom;
+  if (invalidCustom) seatSection.hidden = true;
 }
 grid.addEventListener('click', event => {
   const button = event.target.closest('[data-hours]'); if (!button) return;
@@ -49,7 +51,7 @@ map.querySelectorAll('.plan-seat').forEach(seat => {
   function toggle() {
     const count = Number(countInput.value);
     if (seats.has(number)) seats.delete(number);
-    else if (seats.size < count) seats.add(number);
+    else if (Number.isInteger(count) && count >= 1 && count <= 16 && seats.size < count) seats.add(number);
     updateSeats();
   }
   seat.addEventListener('click', toggle);
